@@ -1,4 +1,3 @@
-# Opening transaction
 You need to open an unpaid transaction on `Zarinpal` services, for that you should use `openTransaction` method implemented on `ZarinpalService` that is injected inside a `Service` or a `Controller`.
 
 
