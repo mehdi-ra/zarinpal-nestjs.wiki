@@ -23,7 +23,7 @@ After successful installation you need to register zarinpal-nestjs module in you
 export class AppModule {}
 
 ```
-### Module Avalaible options:
+### Module Avalaible options
 | name | Description | default|
 |---   |---          | ---    |
 |callBackUrl (required)| The URL that Zarinpal redirects the user to after payment is made. | No Default - Required |
