@@ -15,6 +15,7 @@ export class AppController {
 ```
 
 ## Open transaction
+You should use `openTransaction` method to create a transaction on zarinpal API's. 
 ```
   async openTransaction(): Promise<ZarinpalRequestResult['data']> {
       const transactionResult = await this.zarinpalService.openTransaction({
