@@ -14,6 +14,7 @@ export class AppController {
 
 ```
 
+
 ## Open transaction
 You should use `openTransaction` method to create a transaction on zarinpal API's. 
 ```
@@ -26,6 +27,8 @@ You should use `openTransaction` method to create a transaction on zarinpal API'
      return transactionResult;
   }
 ```
+
+
 ### Open transaction options
 Starred options are `required`.
 | Name     | Description    | Default    |
