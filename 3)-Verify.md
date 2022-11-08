@@ -2,13 +2,10 @@ When the completes the payment process, you need to verify you get the result an
 
 ### Get Verify parameters using specific validator
 ```
-// Inside transaction - imports not written
-
 @Get()
 async verifyTransaction(@Query() query: ZarinpalVerifyQueryParams) {
   // Do stuff with query params.
 }
-
 ```
 
 ## Verify using `ZarinpalService`
@@ -18,9 +15,13 @@ In above example, I used `ZarinpalVerifyQueryParams` as type of query parameter.
 ```
 @Get()
 async verifyTransaction(@Query() query: ZarinpalVerifyQueryParams) {
-    return await this.zarinpalService.verifyRequest({
+    const transaction = await this.appService.findTransactionByAuthority(
+      query.Authority,
+    );
+
+    await this.zarinpalService.verifyTransaction({
       authority: query.Authority,
-      amount: 10000, // Better to load from
+      amount: transaction.amount,
     });
 }
 ```
